@@ -1,0 +1,1 @@
+Mahalaxmi Group is offering new **[residential properties in Kharadi Pune](https://mahalaxmipune.com)**. The projects are very near to the prime locations like Magarpatta, Vimananagar, Wagholi, IT parks. Visit our website for new 2 BHK and 3 BHK flats available in Kharadi.
